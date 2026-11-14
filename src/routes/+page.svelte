@@ -4,7 +4,7 @@
 
 <svelte:head>
 	<title>Plico</title>
-	<meta name="description" content="An comprehensive open-source on-device PDF editor." />
+	<meta name="description" content="A fully local and private PDF tool." />
 </svelte:head>
 
 <Hero />
