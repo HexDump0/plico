@@ -142,8 +142,8 @@
 			rel="noopener noreferrer"
 			class="hidden min-h-11 items-center gap-1.5 rounded-md transition-colors hover:text-brand sm:flex"
 			><span class="flex items-center gap-1.5"
-				><IconBrandGithub size={21} aria-hidden="true" /><span class="hidden md:inline">Github</span
-				><span class="sr-only md:hidden">Github</span></span
+				><IconBrandGithub size={21} aria-hidden="true" /><span class="hidden md:inline">GitHub</span
+				><span class="sr-only md:hidden">GitHub</span></span
 			></a
 		>
 		<!-- The path is resolved; the lint rule only accepts a bare resolve() call, not one with a hash. -->
